@@ -1,0 +1,2 @@
+test_set_size,top_k_fraction,top_k_customers,precision_at_10pct,overall_churn_rate,lift_at_10pct
+1409,0.1,141,0.695035,0.265436,2.618462
