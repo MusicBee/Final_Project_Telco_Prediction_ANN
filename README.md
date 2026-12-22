@@ -2,7 +2,7 @@
 
 ## BAN6440 --- Final Project \| Nexford University
 
-**Prepared by:** Wale Adedibu\
+**Prepared by:** Kayode Ogunyemi\
 **Project:** End-to-end machine-learning prototype for
 telecommunications customer churn prediction\
 **Notebook:** `Telco_Customer_Churn_Prediction_Project.ipynb`\
@@ -303,7 +303,7 @@ source citation before final submission.
 
 ------------------------------------------------------------------------
 
-**Wale Adedibu**\
+**Kayode Ogunyemi**\
 **BAN6440 --- Final Project**\
 **Nexford University**\
 **December 2026**
